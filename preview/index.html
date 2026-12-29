@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookEase — Appointment Booking (Demo)</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="page-head">
+  <div class="brand">
+    <div class="brand-mark">BE</div>
+    <div>
+      <div class="brand-name">BookEase</div>
+      <div class="brand-sub">WordPress Appointment Booking Plugin</div>
+    </div>
+  </div>
+  <div class="head-note">Customer booking form + admin overview <span class="demo-tag">Demo data</span></div>
+</header>
+
+<main class="layout">
+  <!-- Customer booking widget -->
+  <section class="card booking-card" aria-label="Book an appointment">
+    <div class="booking-hero">
+      <div>
+        <h1>Book an Appointment</h1>
+        <p>Glow Studio Salon · Johar Town, Lahore</p>
+      </div>
+      <div class="rating"><span class="stars">★★★★★</span><span>4.9 · 312 reviews</span></div>
+    </div>
+
+    <div class="steps">
+      <span class="step active"><i>1</i> Service</span>
+      <span class="step-line"></span>
+      <span class="step active"><i>2</i> Date &amp; Time</span>
+      <span class="step-line"></span>
+      <span class="step"><i>3</i> Details</span>
+    </div>
+
+    <h2 class="section-title">Choose a service</h2>
+    <div class="services" id="serviceGrid"></div>
+
+    <h2 class="section-title">Pick a date</h2>
+    <div class="dates" id="dateStrip"></div>
+
+    <h2 class="section-title">Available times <span class="muted" id="slotHint"></span></h2>
+    <div class="slots" id="slotGrid"></div>
+
+    <h2 class="section-title">Your details</h2>
+    <form id="bookingForm">
+      <div class="form-row">
+        <label>Full name<input required name="name" type="text" placeholder="e.g. Mahnoor Fatima"></label>
+        <label>Phone<input required name="phone" type="tel" placeholder="03xx-xxxxxxx"></label>
+      </div>
+      <label>Email<input required name="email" type="email" placeholder="you@example.com"></label>
+      <div class="summary-bar">
+        <div>
+          <div class="summary-service" id="summaryService">Haircut &amp; Styling</div>
+          <div class="summary-meta" id="summaryMeta">Select a date and time</div>
+        </div>
+        <div class="summary-price" id="summaryPrice">PKR 2,500</div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit" id="confirmBtn" disabled>Select a time slot to continue</button>
+      <p class="fine-print">Free cancellation up to 4 hours before your appointment. A confirmation email is sent instantly.</p>
+    </form>
+  </section>
+
+  <!-- Admin overview -->
+  <aside class="admin-col">
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <h2>Admin Overview</h2>
+          <p class="card-sub">wp-admin → BookEase → Dashboard</p>
+        </div>
+        <span class="badge badge-accent">Today</span>
+      </div>
+      <div class="admin-kpis">
+        <div class="admin-kpi"><div class="admin-kpi-value" id="kpiBookings">6</div><div class="admin-kpi-label">Bookings today</div></div>
+        <div class="admin-kpi"><div class="admin-kpi-value" id="kpiRevenue">PKR 31,400</div><div class="admin-kpi-label">Expected revenue</div></div>
+        <div class="admin-kpi"><div class="admin-kpi-value">2</div><div class="admin-kpi-label">Pending approval</div></div>
+      </div>
+      <h3 class="mini-title">This week</h3>
+      <div class="week-bars" id="weekBars"></div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <div>
+          <h2>Today's Bookings</h2>
+          <p class="card-sub" id="bookingCount">6 appointments</p>
+        </div>
+      </div>
+      <ul class="booking-list" id="bookingList"></ul>
+    </section>
+
+    <section class="card shortcode-card">
+      <h3 class="mini-title">Add to any page with a shortcode</h3>
+      <code class="shortcode">[bookease_booking service="all"]</code>
+      <p class="muted small">Works with Gutenberg, Elementor, and the Classic Editor. No coding needed.</p>
+    </section>
+  </aside>
+</main>
+
+<footer class="footer">BookEase — portfolio demo WordPress plugin · Salon, customers, and bookings are sample demo data.</footer>
+
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

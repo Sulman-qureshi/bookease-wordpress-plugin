@@ -1,0 +1,45 @@
+/* BookEase booking widget */
+.bookease-widget{--be-accent:#b85c38;--be-accent-dark:#9c4a2d;--be-line:#e3d5c6;--be-muted:#7a6a68;
+  background:#fffaf2;border:1px solid var(--be-line);border-radius:16px;padding:24px;
+  box-shadow:0 12px 32px -14px rgba(90,64,48,.10);font-size:14px;color:#33272b;max-width:720px}
+.bookease-title{font-size:22px;font-weight:780;margin:0 0 16px}
+.bookease-services{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin-bottom:16px}
+.bookease-service{border:1.5px solid var(--be-line);border-radius:7px;padding:14px 15px;background:#fffaf2;
+  cursor:pointer;text-align:left;font:inherit;width:100%}
+.bookease-service:hover{border-color:#d8b49c}
+.bookease-service.is-selected{border-color:var(--be-accent);background:#fbf1e8;box-shadow:0 0 0 3px rgba(184,92,56,.14)}
+.bookease-service-name{display:block;font-weight:720;font-size:14.5px}
+.bookease-service-desc{display:block;color:var(--be-muted);font-size:12.5px;margin-top:3px}
+.bookease-service-meta{display:flex;justify-content:space-between;margin-top:11px;font-size:12.5px;color:var(--be-muted);font-weight:620}
+.bookease-service-price{color:var(--be-accent-dark);font-weight:780;font-size:14px}
+.bookease-label{display:block;font-weight:680;font-size:13px;margin:14px 0 8px}
+.bookease-input{display:block;width:100%;height:41px;border:1.5px solid var(--be-line);border-radius:7px;
+  padding:0 12px;font:inherit;background:#fffaf2;box-sizing:border-box}
+.bookease-input:focus{outline:none;border-color:var(--be-accent);box-shadow:0 0 0 3px rgba(184,92,56,.15)}
+.bookease-slots{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+.bookease-slot{border:1.5px solid var(--be-line);background:#fffaf2;border-radius:7px;padding:9px 4px;
+  cursor:pointer;font:inherit;font-weight:660;font-size:13px;text-align:center}
+.bookease-slot:hover:not(:disabled){border-color:#d8b49c}
+.bookease-slot.is-selected{background:var(--be-accent);border-color:var(--be-accent);color:#fffaf2}
+.bookease-slot:disabled{background:#efe7dc;color:#a99a8d;cursor:not-allowed;text-decoration:line-through}
+.bookease-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bookease-summary{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#fbf1e8;
+  border:1px dashed #d8b49c;border-radius:7px;padding:13px 16px;margin:16px 0 14px}
+.bookease-summary-service{font-weight:740}
+.bookease-summary-price{font-size:18px;font-weight:800;color:var(--be-accent-dark);white-space:nowrap}
+.bookease-muted{color:var(--be-muted);font-size:12.5px}
+.bookease-submit{width:100%;height:44px;border:0;border-radius:7px;background:var(--be-accent);color:#fffaf2;
+  font:inherit;font-weight:700;cursor:pointer;box-shadow:none}
+.bookease-submit:hover:not(:disabled){background:var(--be-accent-dark)}
+.bookease-submit:disabled{background:#d3bda9;box-shadow:none;cursor:not-allowed}
+.bookease-message{font-weight:640;margin:12px 0 0}
+.bookease-message.is-success{color:#596c4e}
+.bookease-message.is-error{color:#b91c1c}
+.bookease-fineprint{color:var(--be-muted);font-size:12px;text-align:center;margin:11px 0 0}
+@media (max-width:640px){
+  .bookease-services,.bookease-row{grid-template-columns:1fr}
+  .bookease-slots{grid-template-columns:repeat(3,1fr)}
+}
+.bookease-widget{box-shadow:0 1px 3px rgba(90,64,48,.08);border-radius:10px}
+.bookease-title{font-family:Georgia,"Times New Roman",serif;font-weight:700}
+.bookease-service,.bookease-input,.bookease-slot{border-width:1px}
