@@ -2,7 +2,7 @@
 
 A WordPress plugin that lets customers book appointments from any page with a shortcode, while the business manages services and bookings from wp-admin. Built for salons, clinics, consultants, and any service business that takes appointments.
 
-> **Portfolio demo project.** Built as a demonstration of WordPress plugin development skills. The salon, customers, and bookings in the preview are sample demo data; this was not built for a client.
+> **Portfolio project.** Built as a demonstration of WordPress plugin development skills. The salon, customers, and bookings in the preview are sample data; this was not built for a client.
 
 ![BookEase booking form and admin overview](docs/screenshot.png)
 
@@ -31,7 +31,7 @@ A WordPress plugin that lets customers book appointments from any page with a sh
 
 ```
 03-wordpress-bookease/
-├── preview/                              # Zero-install interactive demo
+├── preview/                              # Zero-install interactive preview
 │   ├── index.html                        # Booking form + admin overview
 │   ├── styles.css
 │   └── app.js
@@ -40,7 +40,7 @@ A WordPress plugin that lets customers book appointments from any page with a sh
     ├── uninstall.php                     # Table/option cleanup
     ├── readme.txt                        # WordPress.org-style readme
     ├── includes/
-    │   ├── class-bookease-activator.php  # Table creation + demo services
+    │   ├── class-bookease-activator.php  # Table creation + sample services
     │   ├── class-bookease-shortcode.php  # [bookease_booking] + assets
     │   ├── class-bookease-ajax.php       # Slot availability + booking endpoint
     │   └── class-bookease-admin.php      # wp-admin menu, dashboard, services
@@ -69,6 +69,6 @@ Business hours and slot length are constants (`OPEN_TIME`, `CLOSE_TIME`, `SLOT_M
 
 **Name:** BookEase Appointment Booking Plugin — WordPress (Demo Project)
 
-**Description:** A WordPress appointment booking plugin demo with a shortcode booking form, AJAX-powered time-slot availability, double-booking protection, automatic confirmation emails, and a wp-admin dashboard for managing services and bookings. Built as a portfolio project to demonstrate custom database tables, WordPress hooks and nonces, and clean plugin architecture.
+**Description:** A WordPress appointment booking plugin with a shortcode booking form, AJAX-powered time-slot availability, double-booking protection, automatic confirmation emails, and a wp-admin dashboard for managing services and bookings. Built as a portfolio project to demonstrate custom database tables, WordPress hooks and nonces, and clean plugin architecture.
 
 **Skills:** WordPress · PHP · MySQL · JavaScript · AJAX · Plugin Development

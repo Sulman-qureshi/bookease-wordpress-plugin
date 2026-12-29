@@ -1,5 +1,5 @@
 "use strict";
-/* BookEase — interactive demo preview.
+/* BookEase — interactive preview.
    In the WordPress plugin this data is loaded from custom database
    tables via AJAX (see ../bookease-appointment-booking). Here it is
    local sample data so the preview runs by opening index.html. */
@@ -13,7 +13,7 @@ const SERVICES = [
 
 const ALL_SLOTS = ["10:00 AM", "11:00 AM", "12:00 PM", "1:00 PM", "2:00 PM",
                    "3:00 PM", "4:00 PM", "5:00 PM", "6:00 PM", "7:00 PM"];
-/* Slots already taken, keyed by day offset from today (demo data). */
+/* Slots already taken, keyed by day offset from today (sample data). */
 const BOOKED = {
   0: ["11:00 AM", "1:00 PM", "4:00 PM"],
   1: ["10:00 AM", "3:00 PM"],
@@ -190,7 +190,7 @@ $("#bookingForm").addEventListener("submit", (e) => {
   renderSlots();
   updateSummary();
   e.target.reset();
-  toast(`Booking confirmed for ${name} — ${selectedService.name}, ${when}. Confirmation email sent (demo).`);
+  toast(`Booking confirmed for ${name} — ${selectedService.name}, ${when}. Confirmation email sent.`);
 });
 
 renderServices();

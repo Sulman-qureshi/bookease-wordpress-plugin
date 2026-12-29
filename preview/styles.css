@@ -12,7 +12,7 @@ body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Aria
 .brand-name{font-weight:780;font-size:19px;line-height:1.1}
 .brand-sub{font-size:12.5px;color:var(--muted)}
 .head-note{color:var(--muted);font-weight:580}
-.demo-tag{background:var(--accent-soft);color:var(--accent-dark);font-size:10.5px;font-weight:750;padding:2px 9px;border-radius:4px;vertical-align:2px}
+.sample-tag{background:var(--accent-soft);color:var(--accent-dark);font-size:10.5px;font-weight:750;padding:2px 9px;border-radius:4px;vertical-align:2px}
 
 .layout{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:18px;align-items:start}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
@@ -129,7 +129,7 @@ body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Aria
   .form-row{grid-template-columns:1fr}
 }
 
-/* Human, grounded finish: warm service-business feel */
+/* Warm service-business feel */
 .card{box-shadow:0 1px 3px rgba(90,64,48,.07)}
 .brand-name,.booking-hero h1,.card h2{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:0}
 .service,.date-btn,.slot{border-width:1px}
